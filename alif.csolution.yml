@@ -13,6 +13,7 @@ solution:
   packs:
     - pack: AlifSemiconductor::Ensemble@2.0.4
     - pack: ARM::CMSIS@6.0.0
+    - pack: ARM::CMSIS-Compiler@2.1.0
 
   target-types:
     - type: E7-HE
@@ -63,3 +64,4 @@ solution:
     - project: blinky/blinky.cproject.yml
     - project: hello/hello.cproject.yml
     - project: hello_rtt/hello_rtt.cproject.yml
+    - project: stories260k_runner/stories260k_runner.cproject.yml
