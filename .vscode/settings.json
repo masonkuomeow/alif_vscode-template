@@ -9,6 +9,6 @@
     "debug.hideSlowPreLaunchWarning": true,
     "debug.showInStatusBar": "never",
 
-    "alif.setools.root": "C:/Users/mason/alif/app-release-exec-macos",
+    "alif.setools.root": "../app-release-exec",
     "alif.setools.comport": "COM3"
 }
