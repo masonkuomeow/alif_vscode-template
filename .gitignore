@@ -5,3 +5,5 @@ tmp/
 *.cbuild-run.yml
 *.cbuild.yml
 *.clangd
+
+jlink_*.txt
